@@ -1,0 +1,22 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Smoke Suite">
+ <test name="Smoke Requisition Tests on Chrome">
+ <classes>
+<class name="business.tests.RequisitionListTest">
+ <methods>
+   <include name="navigateToCreateRFQ">
+   </include>
+ </methods>
+
+</class>
+ <class name="business.tests.RFQTest">
+  <methods>
+      <include name="validPublicBidRFQ">
+
+      </include>
+  </methods>
+ </class>
+ </classes>
+ </test>
+
+</suite>

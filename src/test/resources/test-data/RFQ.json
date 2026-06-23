@@ -1,0 +1,16 @@
+{
+  "projectName": "ProcureLink",
+  "departmentName": "Backend",
+  "paymentMethod": "Bank",
+  "catalogItemName1": "DUP",
+  "categoryName": "Art",
+  "title": "RFQ",
+  "justification": "Selenium Justification",
+  "referenceNumber": "123456789",
+  "quantity": "3",
+  "catalogItemName2": "Port Network Switch",
+  "quantity2":"2" ,
+  "catalogItemDescription2": "",
+  "draftTitle":"Draft",
+  "emptyTitle": "The title is required."
+}

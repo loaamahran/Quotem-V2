@@ -1,0 +1,50 @@
+[INFO] - [19-06-2026 03:33:41] [main] [Utils.FileUtils] - Log archived as: logs_2026-06-19_03-33-40.log
+[INFO] - [19-06-2026 03:33:41] [main] [Listeners.TestNGListeners] - Test Execution started
+[INFO] - [19-06-2026 03:33:41] [main] [Listeners.TestNGListeners] - Directories cleaned
+[INFO] - [19-06-2026 03:33:41] [main] [Utils.FileUtils] - Directory created successfully:  test-output/screenshots/
+[INFO] - [19-06-2026 03:33:41] [main] [Utils.FileUtils] - Directory created successfully:  test-output/recordings/
+[INFO] - [19-06-2026 03:33:41] [main] [Utils.FileUtils] - Directory created successfully:  src/test/resources/downloads/
+[INFO] - [19-06-2026 03:33:41] [main] [Listeners.TestNGListeners] - Directories created
+[INFO] - [19-06-2026 03:33:41] [main] [Listeners.TestNGListeners] - Properties loaded
+[INFO] - [19-06-2026 03:33:41] [main] [Utils.report.AllureEnvironmentManager] - Allure environment variables set.
+[INFO] - [19-06-2026 03:33:41] [main] [Listeners.TestNGListeners] - Allure environment set
+[INFO] - [19-06-2026 03:33:42] [main] [business.tests.BaseTest] - Properties loaded successfully
+[INFO] - [19-06-2026 03:33:42] [main] [Drivers.GUIDriver] - Initializing GUIDriver with browser: chrome
+[INFO] - [19-06-2026 03:33:42] [main] [Drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [19-06-2026 03:33:46] [main] [Utils.actions.BrowserUtils] - Navigated to URL: https://staging.quotem.tech/login/business
+[INFO] - [19-06-2026 03:33:46] [main] [business.tests.BaseTest] - Test setup complete
+[INFO] - [19-06-2026 03:33:46] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.id: E-mail or phone number  - retrying...
+[INFO] - [19-06-2026 03:33:46] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.id: E-mail or phone number  - retrying...
+[INFO] - [19-06-2026 03:33:46] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.id: E-mail or phone number  - retrying...
+[INFO] - [19-06-2026 03:33:47] [main] [Utils.actions.ElementsUtils] - Typed text:  ahmed.eltabarani@quote-m.com  into element:  By.id: E-mail or phone number
+[INFO] - [19-06-2026 03:33:47] [main] [Utils.actions.ElementsUtils] - Typed text:  Test1234@  into element:  By.id: outlined-adornment-password
+[INFO] - [19-06-2026 03:33:47] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.name: rememberMe
+[INFO] - [19-06-2026 03:33:47] [main] [Utils.actions.BrowserUtils] - Current URL:  https://staging.quotem.tech/login/business/
+[INFO] - [19-06-2026 03:33:47] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //button[@type='submit']
+[INFO] - [19-06-2026 03:33:48] [main] [Utils.actions.BrowserUtils] - URL changed to: https://staging.quotem.tech/route-director
+[INFO] - [19-06-2026 03:33:48] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.cssSelector: a[href='/business/purchase-requests']  - retrying...
+[INFO] - [19-06-2026 03:33:49] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.cssSelector: a[href='/business/purchase-requests']
+[INFO] - [19-06-2026 03:33:49] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //button[contains(text(),'Create')]  - retrying...
+[INFO] - [19-06-2026 03:33:50] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //button[contains(text(),'Create')]
+[INFO] - [19-06-2026 03:33:50] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //span[contains(text(),'Quotations')]
+[INFO] - [19-06-2026 03:33:50] [main] [Listeners.TestNGListeners] - Test Case invalidSaveAsDraft started
+[INFO] - [19-06-2026 03:33:50] [main] [Utils.actions.ElementsUtils] - Typed text:     into element:  By.id: Requests for Quotations Title
+[INFO] - [19-06-2026 03:33:50] [main] [pages.business.RFQPage] - RFQ title entered:  
+[INFO] - [19-06-2026 03:33:51] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.cssSelector: svg[data-testid='SaveIcon']
+[INFO] - [19-06-2026 03:33:51] [main] [Utils.actions.ElementsUtils] - Unable to get text from element:  By.xpath: //p[contains(text(),'title')]  - retrying...
+[INFO] - [19-06-2026 03:33:51] [main] [Utils.actions.ElementsUtils] - Unable to get text from element:  By.xpath: //p[contains(text(),'title')]  - retrying...
+[INFO] - [19-06-2026 03:33:51] [main] [Utils.actions.ElementsUtils] - Unable to get text from element:  By.xpath: //p[contains(text(),'title')]  - retrying...
+[INFO] - [19-06-2026 03:33:51] [main] [Utils.actions.ElementsUtils] - Unable to get text from element:  By.xpath: //p[contains(text(),'title')]  - retrying...
+[INFO] - [19-06-2026 03:33:51] [main] [Utils.actions.ElementsUtils] - Unable to get text from element:  By.xpath: //p[contains(text(),'title')]  - retrying...
+[INFO] - [19-06-2026 03:33:51] [main] [Utils.actions.ElementsUtils] - Unable to get text from element:  By.xpath: //p[contains(text(),'title')]  - retrying...
+[INFO] - [19-06-2026 03:33:51] [main] [Utils.actions.ElementsUtils] - Unable to get text from element:  By.xpath: //p[contains(text(),'title')]  - retrying...
+[INFO] - [19-06-2026 03:33:52] [main] [Utils.actions.ElementsUtils] - Got text:  The title is required.  from element:  By.xpath: //p[contains(text(),'title')]
+[INFO] - [19-06-2026 03:33:52] [main] [Utils.media.ScreenShotUtils] - Screenshot has taken successfully: passed-invalidSaveAsDraft
+[INFO] - [19-06-2026 03:33:52] [main] [Listeners.TestNGListeners] - Test Case invalidSaveAsDraft passed
+[INFO] - [19-06-2026 03:33:52] [main] [Drivers.GUIDriver] - Driver quit successfully
+[INFO] - [19-06-2026 03:33:52] [main] [business.tests.BaseTest] - Driver closed
+[INFO] - [19-06-2026 03:33:52] [main] [Utils.report.AllureReportGenerator] - Old report deleted
+[INFO] - [19-06-2026 03:33:52] [main] [Utils.TerminalUtils] - Executing: allure generate --output test-output/full-report --history-limit 10 test-output/allure-results
+[INFO] - [19-06-2026 03:33:54] [main] [Utils.TerminalUtils] - Command succeeded
+[INFO] - [19-06-2026 03:33:54] [main] [Utils.TerminalUtils] - Executing (no wait): allure serve test-output/allure-results
+[INFO] - [19-06-2026 03:33:54] [main] [Listeners.TestNGListeners] - Test Execution Finished

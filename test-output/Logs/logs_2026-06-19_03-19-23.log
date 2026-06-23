@@ -1,0 +1,20 @@
+[INFO] - [19-06-2026 03:19:23] [main] [Utils.FileUtils] - Log archived as: logs_2026-06-19_03-19-22.log
+[INFO] - [19-06-2026 03:19:23] [main] [Utils.FileUtils] - Deleted old log: logs_2026-06-08_03-13-23.log
+[INFO] - [19-06-2026 03:19:23] [main] [Utils.FileUtils] - Deleted old log: logs_2026-06-08_03-16-12.log
+[INFO] - [19-06-2026 03:19:23] [main] [Utils.FileUtils] - Deleted old log: logs_2026-06-08_03-16-13.log
+[INFO] - [19-06-2026 03:19:23] [main] [Utils.FileUtils] - Deleted old log: logs_2026-06-11_03-20-11.log
+[INFO] - [19-06-2026 03:19:23] [main] [Utils.FileUtils] - Deleted old log: logs_2026-06-11_03-27-57.log
+[INFO] - [19-06-2026 03:19:23] [main] [Utils.FileUtils] - Deleted old log: logs_2026-06-11_12-32-15.log
+[INFO] - [19-06-2026 03:19:23] [main] [Utils.FileUtils] - Deleted old log: logs_2026-06-11_12-32-16.log
+[INFO] - [19-06-2026 03:19:23] [main] [Utils.FileUtils] - Deleted old log: logs_2026-06-11_12-33-48.log
+[INFO] - [19-06-2026 03:19:23] [main] [Utils.FileUtils] - Deleted old log: logs_2026-06-11_12-33-49.log
+[INFO] - [19-06-2026 03:19:23] [main] [Utils.FileUtils] - Deleted old log: logs_2026-06-11_12-40-29.log
+[INFO] - [19-06-2026 03:19:23] [main] [Utils.FileUtils] - Deleted old log: logs_2026-06-11_12-40-57.log
+[INFO] - [19-06-2026 03:19:23] [main] [Utils.FileUtils] - Deleted old log: logs_2026-06-11_12-40-59.log
+[INFO] - [19-06-2026 03:19:23] [main] [Utils.FileUtils] - Deleted old log: logs_2026-06-11_12-43-20.log
+[INFO] - [19-06-2026 03:19:23] [main] [Utils.FileUtils] - Deleted old log: logs_2026-06-11_12-43-21.log
+[INFO] - [19-06-2026 03:19:23] [main] [Utils.FileUtils] - Deleted old log: logs_2026-06-11_12-44-17.log
+[INFO] - [19-06-2026 03:19:23] [main] [Utils.FileUtils] - Deleted old log: logs_2026-06-11_12-46-30.log
+[INFO] - [19-06-2026 03:19:23] [main] [Utils.FileUtils] - Deleted old log: logs_2026-06-11_12-46-31.log
+[INFO] - [19-06-2026 03:19:23] [main] [Utils.FileUtils] - Deleted old log: logs_2026-06-11_12-47-22.log
+[INFO] - [19-06-2026 03:19:23] [main] [Listeners.TestNGListeners] - Test Execution started
