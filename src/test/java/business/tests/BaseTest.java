@@ -38,9 +38,9 @@ public class BaseTest implements WebDriverProvider {
     public WebDriver getWebDriver() {
         return driver.get();
     }
-   @AfterMethod
-   public void tearDown() throws InterruptedException {
+   //@AfterMethod
+   /*public void tearDown() throws InterruptedException {
         driver.quitDriver();
         LogsManager.info("Driver closed");
-  }
+  }*/
 }

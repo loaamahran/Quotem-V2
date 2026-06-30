@@ -136,3 +136,11 @@ Driver info: org.openqa.selenium.chrome.ChromeDriver
 Command: [a0cba85e16f175435ac9a56ed0e03741, screenshot {}]
 Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.197, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60400}, goog:processID: 21856, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60400/devtoo..., se:cdpVersion: 149.0.7827.197, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
 Session ID: a0cba85e16f175435ac9a56ed0e03741
+[INFO] - [30-06-2026 18:49:48] [main] [Listeners.TestNGListeners] - Test Case validPublicBidRFQ failed
+[INFO] - [30-06-2026 18:49:48] [main] [Drivers.GUIDriver] - Driver quit successfully
+[INFO] - [30-06-2026 18:49:48] [main] [business.tests.BaseTest] - Driver closed
+[INFO] - [30-06-2026 18:49:48] [main] [Utils.report.AllureReportGenerator] - Old report deleted
+[INFO] - [30-06-2026 18:49:48] [main] [Utils.TerminalUtils] - Executing: allure generate --output test-output/full-report --history-limit 10 test-output/allure-results
+[INFO] - [30-06-2026 18:49:49] [main] [Utils.TerminalUtils] - Command succeeded
+[INFO] - [30-06-2026 18:49:49] [main] [Utils.TerminalUtils] - Executing (no wait): allure serve test-output/allure-results
+[INFO] - [30-06-2026 18:49:49] [main] [Listeners.TestNGListeners] - Test Execution Finished

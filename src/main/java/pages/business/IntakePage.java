@@ -8,9 +8,10 @@ public class IntakePage {
     GUIDriver driver;
     public IntakePage(GUIDriver driver) {
     this.driver=driver;}
+private final By createLocator=By.xpath("//button[contains(text(),'Create')]") ;
 private final By titleLocator= By.name("title");
 private final By specificationLocator=By.name("specifications");
-private final By suggestionLocator=By.name("specifications");
+private final By suggestionLocator=By.name("suggestions");
 private final By deliveryDateLocator=By.cssSelector("button[aria-label='Choose date']");
 private final By dateValueLocator=By.xpath("//button[text()='30']");
 private final By projectLocator=By.id("react-select-2-input");
@@ -23,12 +24,15 @@ return By.xpath("//div[contains(text(),'"+project+"')]");
 }
 
 public IntakeDetailsPage createIntake(String title,String project,String specifications,String suggesstion,String attachment){
-driver.element().typing(title,titleLocator);
+driver.element().click(createLocator);
+    driver.element().typing(title,titleLocator);
 LogsManager.info("Intake Title Added "+title);
 driver.element().click(projectLocator);
     LogsManager.info("Intake Project Dropdown Clicked ");
 driver.element().click(projectLocatorOption(project));
 LogsManager.info("Project Option Selected"+project);
+driver.element().click(deliveryDateLocator);
+driver.element().click(dateValueLocator);
 driver.element().typing(specifications,specificationLocator);
 LogsManager.info("Intake Specifications added"+specifications);
 driver.element().typing(suggesstion,suggestionLocator);

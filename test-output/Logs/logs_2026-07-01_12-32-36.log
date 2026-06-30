@@ -1,0 +1,42 @@
+[INFO] - [01-07-2026 00:32:14] [main] [Utils.FileUtils] - Log archived as: logs_2026-07-01_12-32-13.log
+[INFO] - [01-07-2026 00:32:14] [main] [Listeners.TestNGListeners] - Test Execution started
+[INFO] - [01-07-2026 00:32:14] [main] [Listeners.TestNGListeners] - Directories cleaned
+[INFO] - [01-07-2026 00:32:14] [main] [Utils.FileUtils] - Directory created successfully:  test-output/screenshots/
+[INFO] - [01-07-2026 00:32:14] [main] [Utils.FileUtils] - Directory created successfully:  test-output/recordings/
+[INFO] - [01-07-2026 00:32:14] [main] [Utils.FileUtils] - Directory created successfully:  src/test/resources/downloads/
+[INFO] - [01-07-2026 00:32:14] [main] [Listeners.TestNGListeners] - Directories created
+[INFO] - [01-07-2026 00:32:14] [main] [Listeners.TestNGListeners] - Properties loaded
+[INFO] - [01-07-2026 00:32:14] [main] [Utils.report.AllureEnvironmentManager] - Allure environment variables set.
+[INFO] - [01-07-2026 00:32:14] [main] [Listeners.TestNGListeners] - Allure environment set
+[INFO] - [01-07-2026 00:32:14] [main] [business.tests.BaseTest] - Properties loaded successfully
+[INFO] - [01-07-2026 00:32:14] [main] [Drivers.GUIDriver] - Initializing GUIDriver with browser: chrome
+[INFO] - [01-07-2026 00:32:14] [main] [Drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [01-07-2026 00:32:18] [main] [Utils.actions.BrowserUtils] - Navigated to URL: https://staging.quotem.tech/login/business
+[INFO] - [01-07-2026 00:32:18] [main] [business.tests.BaseTest] - Test setup complete
+[INFO] - [01-07-2026 00:32:18] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.id: E-mail or phone number  - retrying...
+[INFO] - [01-07-2026 00:32:18] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.id: E-mail or phone number  - retrying...
+[INFO] - [01-07-2026 00:32:18] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.id: E-mail or phone number  - retrying...
+[INFO] - [01-07-2026 00:32:19] [main] [Utils.actions.ElementsUtils] - Typed text:  ahmed.eltabarani@quote-m.com  into element:  By.id: E-mail or phone number
+[INFO] - [01-07-2026 00:32:19] [main] [Utils.actions.ElementsUtils] - Typed text:  Test1234@  into element:  By.id: outlined-adornment-password
+[INFO] - [01-07-2026 00:32:19] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.name: rememberMe
+[INFO] - [01-07-2026 00:32:19] [main] [Utils.actions.BrowserUtils] - Current URL:  https://staging.quotem.tech/login/business/
+[INFO] - [01-07-2026 00:32:19] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //button[@type='submit']
+[INFO] - [01-07-2026 00:32:20] [main] [Utils.actions.BrowserUtils] - URL changed to: https://staging.quotem.tech/business/dashboard/overview?period=this_quarter
+[INFO] - [01-07-2026 00:32:20] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.cssSelector: a[href='/business/master-data']
+[INFO] - [01-07-2026 00:32:20] [main] [Listeners.TestNGListeners] - Test Case validPlantWithCode started
+[INFO] - [01-07-2026 00:32:20] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //button[contains(text(),'Plants')]  - retrying...
+[INFO] - [01-07-2026 00:32:20] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //button[contains(text(),'Plants')]
+[INFO] - [01-07-2026 00:32:20] [main] [pages.business.MasterDataPage] - Move to plant tab
+[INFO] - [01-07-2026 00:32:20] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //button[contains(text(),'Create')]
+[INFO] - [01-07-2026 00:32:20] [main] [pages.business.MasterDataPage] - Click on create plant button
+[INFO] - [01-07-2026 00:32:20] [main] [Utils.actions.ElementsUtils] - Typed text:  5001  into element:  By.id: plant-code
+[INFO] - [01-07-2026 00:32:20] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //button[contains(text(),'Cancel')]/following-sibling::button[contains(text(),'Create')]
+[INFO] - [01-07-2026 00:32:20] [main] [pages.business.MasterDataPage] - Plant code is added5001
+[INFO] - [01-07-2026 00:32:20] [main] [Listeners.TestNGListeners] - Test Case validPlantWithCode passed
+[INFO] - [01-07-2026 00:32:21] [main] [Drivers.GUIDriver] - Driver quit successfully
+[INFO] - [01-07-2026 00:32:21] [main] [business.tests.BaseTest] - Driver closed
+[INFO] - [01-07-2026 00:32:21] [main] [Utils.report.AllureReportGenerator] - Old report deleted
+[INFO] - [01-07-2026 00:32:21] [main] [Utils.TerminalUtils] - Executing: allure generate --output test-output/full-report --history-limit 10 test-output/allure-results
+[INFO] - [01-07-2026 00:32:23] [main] [Utils.TerminalUtils] - Command succeeded
+[INFO] - [01-07-2026 00:32:23] [main] [Utils.TerminalUtils] - Executing (no wait): allure serve test-output/allure-results
+[INFO] - [01-07-2026 00:32:23] [main] [Listeners.TestNGListeners] - Test Execution Finished
