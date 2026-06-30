@@ -73,4 +73,9 @@ public ProcurementActivityPage navigateToProcurementActivity(){
 driver.element().click(procurementActivityLocator);
 return new ProcurementActivityPage(driver);
 }
+    @Step("Navigate to Master Data Page")
+    public MasterDataPage navigateToMasterDataPage(){
+        driver.element().click(masterDataLocator);
+        return new MasterDataPage(driver);
+    }
 }

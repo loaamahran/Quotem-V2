@@ -32,5 +32,9 @@ driver.element().click(newActivityButton);
 
     return this;
 }
-
+public ProcurementActivityPage validation(String text){
+    String actual=driver.element().getText(activityNameInputLocator);
+driver.verify().assertEqual(actual,text,"Created Activity name is "+actual);
+return this;
+}
 }

@@ -35,7 +35,7 @@ public void login() {
 }
 @Test
 public void createNewValidActivity(){
-  new ProcurementActivityPage(driver).createNewActivity(activityName,activityCost);
+  new ProcurementActivityPage(driver).createNewActivity(activityName,activityCost).validation(activityName);
 }
 
 }
