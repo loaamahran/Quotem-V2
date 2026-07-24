@@ -2,7 +2,7 @@
   "projectName": "ProcureLink",
   "departmentName": "Backend",
   "paymentMethod": "Bank",
-  "catalogItemName1": "DUP",
+  "catalogItemName1": "Selenium",
   "categoryName": "Art",
   "title": "RFQ",
   "justification": "Selenium Justification",
@@ -12,5 +12,5 @@
   "quantity2":"2" ,
   "catalogItemDescription2": "",
   "draftTitle":"Draft",
-  "emptyTitle": "The title is required."
-}
+  "emptyTitle": "The title is required.",
+"procurementActivity": "Office"}

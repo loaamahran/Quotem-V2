@@ -43,7 +43,7 @@ public class TerminalUtils {
             }
 
             // ── Non-blocking — fire and forget ────────────
-            public static void executeTerminalCommandNoWait(String... commandParts) {
+            /*public static void executeTerminalCommandNoWait(String... commandParts) {
                 try {
                     LogsManager.info("Executing (no wait): " + String.join(" ", commandParts));
                     ProcessBuilder pb = buildProcess(commandParts);
@@ -53,6 +53,20 @@ public class TerminalUtils {
                 } catch (IOException e) {
                     LogsManager.error("Failed to execute: " +
                             String.join(" ", commandParts), e.getMessage());
+                }
+            }*/
+            // ── Non-blocking — fire and forget, returns the Process so caller can track its PID ──
+            public static Process executeTerminalCommandNoWait(String... commandParts) {
+                try {
+                    LogsManager.info("Executing (no wait): " + String.join(" ", commandParts));
+                    ProcessBuilder pb = buildProcess(commandParts);
+                    pb.directory(AllureConstants.USER_DIR.toFile());
+                    pb.inheritIO();
+                    return pb.start();
+                } catch (IOException e) {
+                    LogsManager.error("Failed to execute: " +
+                            String.join(" ", commandParts), e.getMessage());
+                    return null;
                 }
             }
         }

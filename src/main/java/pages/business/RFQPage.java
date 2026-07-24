@@ -20,12 +20,14 @@ public class RFQPage {
     int randomNumber = ElementsUtils.generateRandomNumber(10);
     //Static locators
     private final By projectsDropdownLocator = By.id("react-select-2-input");
-    private final By departmentLocator = By.id("react-select-3-input");
+    private final By procurementActivityLocator = By.id("react-select-3-input");
+
+    private final By departmentLocator = By.id("react-select-4-input");
     private final By RFQTitleLocator = By.id("Requests for Quotations Title");
-    private final By shippingAddressesDropdownLocator = By.id("react-select-4-input");
-    private final By shippingAddressOptionLocator = By.id("react-select-4-option-" + randomNumber);
+    private final By shippingAddressesDropdownLocator = By.id("react-select-5-input");
+    private final By shippingAddressOptionLocator = By.id("react-select-5-option-" + randomNumber);
     private final By refernceNumberLocator = By.id("Reference Purchase Number");
-    private final By paymentMethodLocator = By.id("react-select-5-input");
+    private final By paymentMethodLocator = By.id("react-select-6-input");
     private final By justificationLocator = By.cssSelector("textarea[name=justifications]");
     private final By subContractorLocator = By.name("isSubcontractor");
 
@@ -42,7 +44,7 @@ public class RFQPage {
     private final By catalogButtonLocator = By.xpath("//button[contains(.,'Add Catalog item')]");
     private final By customButtonLocator = By.xpath("//button[contains(.,'Add Custom item')]");
     //Catalog item Locators
-    int number = 8;
+    int number = 9;
     private final By firstCatalogItemDropdownLocator = By.id("react-select-" + number + "-input");
     String catalogItemOption = JsonReader.getJsonData("catalogItemName1");
     private final By firstCatalogItemValue = By.xpath("//div[@id='react-select-8-listbox']//p[contains(text(),'" + catalogItemOption + "')]");
@@ -83,43 +85,44 @@ public class RFQPage {
         );
     }
 
-    private By departmentOptionLocator(String text) {
+    private By procurementActivityOptionLocator(String text) {
         return By.xpath(
                 "//div[@id='react-select-3-listbox']//*[@role='option' and contains(text(),'" + text + "')]"
+        );
+    }
+    private By departmentOptionLocator(String text) {
+        return By.xpath(
+                "//div[@id='react-select-4-listbox']//*[@role='option' and contains(text(),'" + text + "')]"
         );
     }
 
     private By paymentOptionLocator(String text) {
         return By.xpath(
-                "//div[@id='react-select-5-listbox']//*[@role='option' and contains(text(),'" + text + "')]"
+                "//div[@id='react-select-6-listbox']//*[@role='option' and contains(text(),'" + text + "')]"
         );
     }
 
     private By catalogItemOptionLocator(String text) {
         return By.xpath(
-                "//div[@id='react-select-8-listbox']//p[contains(text(),'" + text + "')]"
+                "//div[@id='react-select-9-listbox']//p[contains(text(),'" + text + "')]"
         );
     }
 
     private By publishCategoryOptionLocator(String text) {
         return By.xpath("//p[text()='" + text + "']//preceding-sibling::span//input[@type='checkbox']");
     }
-private By procurementActivityOptionLocator(String text){
-  return By.xpath("");
-}
 
-    /*public RFQPage selectProject() {
-            driver.element().click(projectsDropdownLocator);
-            LogsManager.info("Project dropdown opened");
-            driver.element().click(projectOptionLocator);
-            LogsManager.info("Project", projectOptionLocator.toString(), "has been selected");
-            return this;
-        }*/
-    public RFQPage mainInfo(String title, String referenceNumber, String justification, String project, String department, String paymentMethod) {
+
+    public RFQPage mainInfo(String title, String referenceNumber, String justification, String project, String procurementActivity,String department, String paymentMethod) {
         driver.element().click(projectsDropdownLocator);
         LogsManager.info("Project dropdown opened");
         driver.element().click(projectOptionLocator(project));
         LogsManager.info("Project", projectOptionLocator(project).toString(), "has been selected");
+
+        driver.element().click(procurementActivityLocator);
+        LogsManager.info("Procurement Activity dropdown opened");
+        driver.element().click(procurementActivityOptionLocator(procurementActivity));
+        LogsManager.info("Procurement Activity", procurementActivityOptionLocator(procurementActivity).toString(), "has been selected");
         driver.element().click(departmentLocator);
         LogsManager.info("Department dropdown opened");
 
@@ -170,6 +173,7 @@ private By procurementActivityOptionLocator(String text){
         number += 2;
 
         driver.element().click(firstCatalogItemDropdownLocator);
+        driver.element().typing(catalogItemName,firstCatalogItemDropdownLocator);
         driver.element().click(catalogItemOptionLocator(catalogItemName));
         LogsManager.info("Catalog item", catalogItemName, "selected from dropdown");
         driver.element().typing(quantity, quantityLocator);

@@ -37,6 +37,7 @@ public class RFQTest extends BaseTest {
     String categoryName;
     String draftTitle;
     String emptyTitle;
+    String procurementActivity;
     @BeforeSuite
     public void loadTestData() {
         JsonReader loginData = new JsonReader("Login");
@@ -61,7 +62,8 @@ public class RFQTest extends BaseTest {
         catalogItemDescription2=getJsonData("catalogItemDescription2");
         categoryName=getJsonData("categoryName");
         draftTitle=getJsonData("draftTitle")+TimeUtils.getTimestamp();
-    emptyTitle=getJsonData("emptyTitle");}
+    emptyTitle=getJsonData("emptyTitle");
+    procurementActivity=getJsonData("procurementActivity");}
     @BeforeMethod
     public void login() {
  //Driver exists here — created by BaseTest @BeforeMethod first
@@ -76,7 +78,7 @@ public class RFQTest extends BaseTest {
 @Description("Generating RFQ using public bid,clarification meeting,department,reference number,etc..")
 public void validPublicBidRFQ(){
 
- new RFQPage(driver).mainInfo(title,referenceNumber,justification,projectName,departmentName,paymentMethod)
+ new RFQPage(driver).mainInfo(title,referenceNumber,justification,projectName,procurementActivity,departmentName,paymentMethod)
          .itemSelection(catalogItemName1,quantity,catalogItemDescription1).supplyChannel(categoryName).submitAction().detailsValidationWithTitle(title);
 }
 @Test

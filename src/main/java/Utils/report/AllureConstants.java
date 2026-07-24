@@ -57,6 +57,7 @@ public class AllureConstants {
     public static final String INDEX_HTML       = "index.html";
     public static final String REPORT_PREFIX    = "AllureReport_";
     public static final String REPORT_EXTENSION = ".html";
+    static final String ALLURE_EXECUTABLE = "C:\\Users\\DELL\\AppData\\Roaming\\npm\\allure.cmd";
 
     public static final String ALLURE_ZIP_BASE_URL = "https://repo.maven.apache.org/maven2/io/qameta/allure/allure-commandline/";
     public static final Path   EXTRACTION_DIR      = USER_HOME.resolve(".m2/repository/allure");
