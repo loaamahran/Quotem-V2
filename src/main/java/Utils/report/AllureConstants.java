@@ -48,7 +48,7 @@ public class AllureConstants {
 
     //  All paths built from USER_DIR — no null risk
     public static final Path RESULTS_FOLDER         = USER_DIR.resolve("test-output/allure-results");
-    public static final Path REPORT_PATH            = USER_DIR.resolve("test-output/reports");
+    public static final Path REPORT_PATH           = USER_DIR.resolve("test-output/reports");
     public static final Path FULL_REPORT_PATH = USER_DIR.resolve("test-output/full-report");
 
     public static final Path HISTORY_FOLDER         = FULL_REPORT_PATH.resolve("history");

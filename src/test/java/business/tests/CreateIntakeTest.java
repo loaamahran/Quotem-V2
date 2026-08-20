@@ -6,6 +6,7 @@ import io.qameta.allure.Step;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.BeforeSuite;
 import org.testng.annotations.Test;
+import pages.business.IntakeListPage;
 import pages.business.IntakePage;
 import pages.business.LoginPage;
 import pages.business.NavbarPage;
@@ -39,5 +40,9 @@ public void configure(){
 @Step("Create Valid intake")
 public void validIntake()
 {new IntakePage(driver).createIntake(title,project,specifications,suggestions,attachment);
+}
+@Test
+    public void navigate(){
+   new IntakeListPage(driver).navigateToIntakeDetailsPage();
 }
 }

@@ -206,6 +206,7 @@ public class RFQPage {
 
     public RFQDetailsPage submitAction() {
         driver.element().click(submitButtonLocator);
+        LogsManager.info("Submit button is clicked and redirected to RFQ details page");
         return new RFQDetailsPage(driver);
     }
 

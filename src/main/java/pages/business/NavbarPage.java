@@ -78,4 +78,9 @@ return new ProcurementActivityPage(driver);
         driver.element().click(masterDataLocator);
         return new MasterDataPage(driver);
     }
+    public ImportSupplierPage navigateToImportSupplierPage(){
+     driver.element().click(suppliersParentLocator);
+        driver.element().click(allSuppliersLocator);
+     return new ImportSupplierPage(driver);
+    }
 }

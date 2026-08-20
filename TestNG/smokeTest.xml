@@ -16,6 +16,7 @@
       </include>
   </methods>
  </class>
+     <class name="business.tests.CreateIntakeTest"></class>
  </classes>
  </test>
 

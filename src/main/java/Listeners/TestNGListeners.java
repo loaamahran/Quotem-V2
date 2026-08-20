@@ -88,10 +88,10 @@ public class TestNGListeners implements IInvokedMethodListener, ITestListener, I
 
     // ── REST STAYS THE SAME ────────────────────────
     public void onExecutionStart() {
-        // ✅ 1. Archive current log → saves previous run
+        //  1. Archive current log → saves previous run
         FileUtils.archiveFile(LogsManager.LOGS_PATH + "logs.log");
 
-        // ✅ 2. Delete old archives → keeps folder clean
+        //  2. Delete old archives → keeps folder clean
         FileUtils.deleteOldLogs(LogsManager.LOGS_PATH, 7);
         System.out.println("======= LISTENER STARTED =======");
 
@@ -131,7 +131,7 @@ public class TestNGListeners implements IInvokedMethodListener, ITestListener, I
         FileUtils.cleanDirectory(new File(ScreenRecord.RECORDINGS_PATH));
         FileUtils.cleanDirectory(new File("src/test/resources/downloads/"));
 
-        // ✅ Archive old log — don't delete it
+        //  Archive old log — don't delete it
         //FileUtils.archiveFile(LogsManager.LOGS_PATH + "logs.log");
     }
 
