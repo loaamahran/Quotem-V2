@@ -32,3 +32,12 @@
 [INFO] - [20-08-2026 20:39:42] [main] [pages.business.IntakeDetailsPage] - Intake Comment is addedPlease Source as soon as possible
 [INFO] - [20-08-2026 20:39:42] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.cssSelector: button[aria-label='Add Clarification']
 [INFO] - [20-08-2026 20:39:42] [main] [pages.business.IntakeDetailsPage] - Intake Comment is sent successfully
+[INFO] - [20-08-2026 20:39:42] [main] [Listeners.TestNGListeners] - Test Case navigateToIntakeDetailsTest passed
+[INFO] - [20-08-2026 20:39:43] [main] [Drivers.GUIDriver] - Driver quit successfully
+[INFO] - [20-08-2026 20:39:43] [main] [business.tests.BaseTest] - Driver closed
+[INFO] - [20-08-2026 20:39:43] [main] [Utils.report.AllureReportGenerator] - Killed previous Allure server (PID 36920)
+[INFO] - [20-08-2026 20:39:43] [main] [Utils.report.AllureReportGenerator] - Old report deleted
+[INFO] - [20-08-2026 20:39:43] [main] [Utils.TerminalUtils] - Executing: C:\Users\DELL\AppData\Roaming\npm\allure.cmd generate --output test-output/full-report test-output/allure-results
+[INFO] - [20-08-2026 20:39:45] [main] [Utils.TerminalUtils] - Command succeeded
+[INFO] - [20-08-2026 20:39:45] [main] [Utils.TerminalUtils] - Executing (no wait): C:\Users\DELL\AppData\Roaming\npm\allure.cmd open C:\Users\DELL\Desktop\Quotem-V2\test-output\full-report
+[INFO] - [20-08-2026 20:39:45] [main] [Listeners.TestNGListeners] - Test Execution Finished

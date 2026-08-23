@@ -1,1 +1,1 @@
-{"id":"7d69d644261f42224e7ff7a3f1bebccf","fullName":"business.tests.IntakeClarificationTest.navigateToIntakeDetailsTest","name":"navigateToIntakeDetailsTest","status":"passed","testResultsByEnv":{"default":"629cb9943904944357e08c6b10e61dcd"}}
+{"id":"7d69d644261f42224e7ff7a3f1bebccf","fullName":"business.tests.IntakeClarificationTest.navigateToIntakeDetailsTest","name":"navigateToIntakeDetailsTest","status":"broken","testResultsByEnv":{"default":"ce17172a1d8111ad20400e83155ccdf6"}}

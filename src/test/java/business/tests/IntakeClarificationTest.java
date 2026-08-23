@@ -26,7 +26,7 @@ public void configure() {
     new LoginPage(driver).loginWithEmail(email, password);
     new NavbarPage(driver).navigateToIntake();
 }
-@Test
+@Test(groups = {"regression"},priority = 3)
 public void navigateToIntakeDetailsTest()
 {new IntakeListPage(driver).navigateToIntakeDetailsPage().addIntakeComment(comment);
 }

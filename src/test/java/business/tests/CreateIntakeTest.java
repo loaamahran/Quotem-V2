@@ -36,12 +36,13 @@ public void configure(){
  new LoginPage(driver).loginWithEmail(email,password);
  new NavbarPage(driver).navigateToIntake();
 }
-@Test
+@Test(groups = {"regression"},priority = 2)
 @Step("Create Valid intake")
 public void validIntake()
 {new IntakePage(driver).createIntake(title,project,specifications,suggestions,attachment);
 }
-@Test
+@Test(groups = {"regression"},priority = 3)
+
     public void navigate(){
    new IntakeListPage(driver).navigateToIntakeDetailsPage();
 }

@@ -19,7 +19,8 @@ public class LoginTest extends BaseTest {
     }
 
     @Step("Login with valid email and password")
-    @Test
+    @Test(groups = {"regression"},priority = 1)
+
     public void loginWithValidEmailAndPassword() {
         String email = getJsonData("email");
         String password = getJsonData("password");

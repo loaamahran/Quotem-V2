@@ -33,7 +33,7 @@ public void login() {
             .loginWithEmail(email, password);
     new NavbarPage(driver).navigateToProcurementActivity();
 }
-@Test
+@Test(groups = {"regression"},priority = 7)
 public void createNewValidActivity(){
   new ProcurementActivityPage(driver).createNewActivity(activityName,activityCost).validation(activityName);
 }

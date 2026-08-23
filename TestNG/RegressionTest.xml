@@ -1,0 +1,17 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Full Regression Suite">
+    <test name="Regression Business Tests">
+<groups>
+    <run>
+        <include name="regression"/>
+    </run>
+</groups>
+        <classes>
+            <class name="business.tests.CreateIntakeTest"/>
+            <class name="business.tests.IntakeClarificationTest"></class>
+            <class name="business.tests.RFQTest"/>
+            <class name="business.tests.ProcurementActivityTest"/>
+        </classes>
+
+    </test>
+</suite>

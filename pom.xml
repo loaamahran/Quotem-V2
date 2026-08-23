@@ -15,6 +15,7 @@
         <maven.compiler.source>25</maven.compiler.source>
         <maven.compiler.target>25</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <suiteXmlFile>TestNG/RegressionTest.xml</suiteXmlFile>
     </properties>
     <build>
         <plugins>
@@ -27,8 +28,9 @@
                  <!--What you need to test when use mvn test must add in configuration!-->
                     <suiteXmlFiles>
                        <suiteXmlFile>
-                           TestNG/smokeTest.xml
+                           {{suiteXmlFile}}
                        </suiteXmlFile>
+
                     </suiteXmlFiles>
                     <argLine>
                         -javaagent:"${settings.localRepository}/org/aspectj/aspectjweaver/${aspectj.version}/aspectjweaver-${aspectj.version}.jar"
