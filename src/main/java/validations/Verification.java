@@ -30,6 +30,7 @@ Assert.assertFalse(condition,message);
 
     @Override
     public void assertEqual(String actual, String expected, String message) {
-Assert.assertEquals(actual,expected,message);
+
+        Assert.assertEquals(actual,expected,message);
     }
 }

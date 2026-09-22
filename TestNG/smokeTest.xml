@@ -2,13 +2,7 @@
 <suite name="Smoke Suite">
  <test name="Smoke Requisition Tests on Chrome">
  <classes>
-<class name="business.tests.RequisitionListTest">
- <methods>
-   <include name="navigateToCreateRFQ">
-   </include>
- </methods>
 
-</class>
  <class name="business.tests.RFQTest">
   <methods>
       <include name="validPublicBidRFQ">
@@ -16,7 +10,30 @@
       </include>
   </methods>
  </class>
-     <class name="business.tests.CreateIntakeTest"></class>
+     <class name="business.tests.CreateIntakeTest">
+         <methods>
+            <include name="validIntake" />
+         </methods>
+     </class>
+
+     <class name="business.tests.IntakeClarificationTest">
+       <methods>
+           <include name="navigateToIntakeDetailsTest"/>
+       </methods>
+     </class>
+     <class name="business.tests.CreateItemTest">
+         <methods>
+             <include name="createCatalogItemTC"/>
+         </methods>
+     </class>
+     <class name="business.tests.ProcurementActivityTest">
+         <methods>
+             <include name="createNewValidActivity"/>
+         </methods>
+     </class>
+
+
+
  </classes>
  </test>
 

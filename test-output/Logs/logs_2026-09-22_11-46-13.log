@@ -1,0 +1,76 @@
+[INFO] - [22-09-2026 23:43:34] [main] [Utils.FileUtils] - Log archived as: logs_2026-09-22_11-43-33.log
+[INFO] - [22-09-2026 23:43:34] [main] [Listeners.TestNGListeners] - Test Execution started
+[INFO] - [22-09-2026 23:43:34] [main] [Listeners.TestNGListeners] - Directories cleaned
+[INFO] - [22-09-2026 23:43:34] [main] [Utils.FileUtils] - Directory created successfully:  test-output/screenshots/
+[INFO] - [22-09-2026 23:43:34] [main] [Utils.FileUtils] - Directory created successfully:  test-output/recordings/
+[INFO] - [22-09-2026 23:43:34] [main] [Utils.FileUtils] - Directory created successfully:  src/test/resources/downloads/
+[INFO] - [22-09-2026 23:43:34] [main] [Listeners.TestNGListeners] - Directories created
+[INFO] - [22-09-2026 23:43:34] [main] [Listeners.TestNGListeners] - Properties loaded
+[INFO] - [22-09-2026 23:43:34] [main] [Utils.report.AllureEnvironmentManager] - Allure environment variables set.
+[INFO] - [22-09-2026 23:43:34] [main] [Listeners.TestNGListeners] - Allure environment set
+[INFO] - [22-09-2026 23:43:34] [main] [business.tests.BaseTest] - Properties loaded successfully
+[INFO] - [22-09-2026 23:43:35] [main] [Drivers.GUIDriver] - Initializing GUIDriver with browser: chrome
+[INFO] - [22-09-2026 23:43:35] [main] [Drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [22-09-2026 23:43:48] [main] [Utils.actions.BrowserUtils] - Navigated to URL: https://staging.quotem.tech/login/business
+[INFO] - [22-09-2026 23:43:48] [main] [business.tests.BaseTest] - Test setup complete
+[INFO] - [22-09-2026 23:43:49] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.id: E-mail or phone number  - retrying...
+[INFO] - [22-09-2026 23:43:49] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.id: E-mail or phone number  - retrying...
+[INFO] - [22-09-2026 23:43:49] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.id: E-mail or phone number  - retrying...
+[INFO] - [22-09-2026 23:43:49] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.id: E-mail or phone number  - retrying...
+[INFO] - [22-09-2026 23:43:49] [main] [Utils.actions.ElementsUtils] - Typed text:  ahmed.eltabarani@quote-m.com  into element:  By.id: E-mail or phone number
+[INFO] - [22-09-2026 23:43:49] [main] [Utils.actions.ElementsUtils] - Typed text:  Test1234@  into element:  By.id: outlined-adornment-password
+[INFO] - [22-09-2026 23:43:49] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.name: rememberMe
+[INFO] - [22-09-2026 23:43:49] [main] [Utils.actions.BrowserUtils] - Current URL:  https://staging.quotem.tech/login/business/
+[INFO] - [22-09-2026 23:43:50] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //button[@type='submit']
+[INFO] - [22-09-2026 23:43:51] [main] [Utils.actions.BrowserUtils] - URL changed to: https://staging.quotem.tech/business/dashboard/overview?period=this_quarter
+[INFO] - [22-09-2026 23:43:51] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //span[text()='Catalog']
+[INFO] - [22-09-2026 23:43:51] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.cssSelector: a[href='/business/catalog?page=1&perPage=10']
+[INFO] - [22-09-2026 23:43:51] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //button[contains(text(),'Create')]  - retrying...
+[INFO] - [22-09-2026 23:43:51] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //button[contains(text(),'Create')]  - retrying...
+[INFO] - [22-09-2026 23:43:51] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //button[contains(text(),'Create')]  - retrying...
+[INFO] - [22-09-2026 23:43:51] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //button[contains(text(),'Create')]  - retrying...
+[INFO] - [22-09-2026 23:43:51] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //button[contains(text(),'Create')]  - retrying...
+[INFO] - [22-09-2026 23:43:51] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //button[contains(text(),'Create')]  - retrying...
+[INFO] - [22-09-2026 23:43:52] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //button[contains(text(),'Create')]
+[INFO] - [22-09-2026 23:43:52] [main] [pages.business.CatalogListPage] - Navigated to create catalog item page
+[INFO] - [22-09-2026 23:43:52] [main] [Listeners.TestNGListeners] - Test Case createInactiveItemTC started
+[INFO] - [22-09-2026 23:43:52] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //span[@aria-label='Click to deactivate']  - retrying...
+[INFO] - [22-09-2026 23:43:52] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //span[@aria-label='Click to deactivate']
+[INFO] - [22-09-2026 23:43:52] [main] [Utils.actions.ElementsUtils] - Typed text:  ItemCode2026-09-22_11-43-34  into element:  By.cssSelector: input[name='item_code']
+[INFO] - [22-09-2026 23:43:52] [main] [pages.business.CreateCatalogItemPage] - Item Code Entered:ItemCode2026-09-22_11-43-34
+[INFO] - [22-09-2026 23:43:53] [main] [Utils.actions.ElementsUtils] - Typed text:  Item2026-09-22_11-43-34  into element:  By.cssSelector: input[name='name']
+[INFO] - [22-09-2026 23:43:53] [main] [pages.business.CreateCatalogItemPage] - Item Name Entered:Item2026-09-22_11-43-34
+[INFO] - [22-09-2026 23:43:53] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.id: react-select-2-input
+[INFO] - [22-09-2026 23:43:53] [main] [pages.business.CreateCatalogItemPage] - Category code dropdown is clicked
+[INFO] - [22-09-2026 23:43:53] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //div[@id='react-select-2-listbox']//*[contains(text(),'6003')]  - retrying...
+[INFO] - [22-09-2026 23:43:53] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //div[@id='react-select-2-listbox']//*[contains(text(),'6003')]  - retrying...
+[INFO] - [22-09-2026 23:43:53] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //div[@id='react-select-2-listbox']//*[contains(text(),'6003')]  - retrying...
+[INFO] - [22-09-2026 23:43:53] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //div[@id='react-select-2-listbox']//*[contains(text(),'6003')]
+[INFO] - [22-09-2026 23:43:53] [main] [pages.business.CreateCatalogItemPage] - Category code is selected: 6003
+[INFO] - [22-09-2026 23:43:53] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.id: react-select-5-input
+[INFO] - [22-09-2026 23:43:53] [main] [pages.business.CreateCatalogItemPage] - Product hierarchy description dropdown is clicked
+[INFO] - [22-09-2026 23:43:53] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //div[@id='react-select-5-listbox']//*[contains(text(),'Cables')]  - retrying...
+[INFO] - [22-09-2026 23:43:53] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //div[@id='react-select-5-listbox']//*[contains(text(),'Cables')]  - retrying...
+[INFO] - [22-09-2026 23:43:54] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //div[@id='react-select-5-listbox']//*[contains(text(),'Cables')]  - retrying...
+[INFO] - [22-09-2026 23:43:54] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //div[@id='react-select-5-listbox']//*[contains(text(),'Cables')]
+[INFO] - [22-09-2026 23:43:54] [main] [pages.business.CreateCatalogItemPage] - ProductHirerachy description is selected: Cables
+[INFO] - [22-09-2026 23:43:54] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.id: react-select-6-input
+[INFO] - [22-09-2026 23:43:54] [main] [pages.business.CreateCatalogItemPage] - Plant dropdown is clicked
+[INFO] - [22-09-2026 23:43:54] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //div[@id='react-select-6-listbox']//*[contains(text(),'0599')]
+[INFO] - [22-09-2026 23:43:54] [main] [pages.business.CreateCatalogItemPage] - Plant is selected:0599
+[INFO] - [22-09-2026 23:43:54] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.id: react-select-7-input
+[INFO] - [22-09-2026 23:43:54] [main] [pages.business.CreateCatalogItemPage] - UOM dropdown is clicked
+[INFO] - [22-09-2026 23:43:54] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //div[@id='react-select-7-listbox']//*[contains(text(),'Set')]
+[INFO] - [22-09-2026 23:43:54] [main] [pages.business.CreateCatalogItemPage] - UOM is selected:Set
+[INFO] - [22-09-2026 23:43:55] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //button[contains(text(),'Create')]  - retrying...
+[INFO] - [22-09-2026 23:43:55] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //button[contains(text(),'Create')]
+[INFO] - [22-09-2026 23:43:55] [main] [Utils.actions.BrowserUtils] - Current URL:  https://staging.quotem.tech/business/catalog/create/item
+[INFO] - [22-09-2026 23:43:55] [main] [Listeners.TestNGListeners] - Test Case createInactiveItemTC failed
+[INFO] - [22-09-2026 23:43:56] [main] [Drivers.GUIDriver] - Driver quit successfully
+[INFO] - [22-09-2026 23:43:56] [main] [business.tests.BaseTest] - Driver closed
+[INFO] - [22-09-2026 23:43:56] [main] [Utils.report.AllureReportGenerator] - Killed previous Allure server (PID 19288)
+[INFO] - [22-09-2026 23:43:56] [main] [Utils.report.AllureReportGenerator] - Old report deleted
+[INFO] - [22-09-2026 23:43:56] [main] [Utils.TerminalUtils] - Executing: C:\Users\DELL\AppData\Roaming\npm\allure.cmd generate --output test-output/full-report test-output/allure-results
+[INFO] - [22-09-2026 23:44:00] [main] [Utils.TerminalUtils] - Command succeeded
+[INFO] - [22-09-2026 23:44:00] [main] [Utils.TerminalUtils] - Executing (no wait): C:\Users\DELL\AppData\Roaming\npm\allure.cmd open C:\Users\DELL\Desktop\Quotem-V2\test-output\full-report
+[INFO] - [22-09-2026 23:44:00] [main] [Listeners.TestNGListeners] - Test Execution Finished

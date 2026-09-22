@@ -1,0 +1,17 @@
+{
+"expectedURL":"https://staging.quotem.tech/business/catalog/create/item",
+"itemName": "Item",
+"itemCode": "ItemCode",
+"categoryCode": "6003",
+"categoryDescription": "",
+"productHierarchy": "",
+"productHierarchyDescription":"Cables",
+"UOM": "Set",
+"plant": "0599",
+"price":"3850.50",
+"stock": "1000",
+"leadTime": "500",
+"nameAR": "منتج",
+"detailsExpectedURL": "staging.quotem.tech/business/catalog/item/",
+  "catalogFilters": ["All", "Active", "Inactive", "Stockable (ZD)", "Non-Stockable (PD)", "Slow Moving/Returned"]
+}

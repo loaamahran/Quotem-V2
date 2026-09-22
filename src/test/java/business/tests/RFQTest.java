@@ -73,7 +73,7 @@ public class RFQTest extends BaseTest {
     }
 
 
-@Test(groups = {"regression"},priority = 5)
+@Test(groups = {"regression"})
 @Step("Create RFQ using public bid option")
 @Description("Generating RFQ using public bid,clarification meeting,department,reference number,etc..")
 public void validPublicBidRFQ(){
@@ -81,7 +81,7 @@ public void validPublicBidRFQ(){
  new RFQPage(driver).mainInfo(title,referenceNumber,justification,projectName,procurementActivity,departmentName,paymentMethod)
          .itemSelection(catalogItemName1,quantity,catalogItemDescription1).supplyChannel(categoryName).submitAction().detailsValidationWithTitle(title);
 }
-@Test(groups = {"regression"},priority = 6)
+@Test(groups = {"regression"})
 @Step("Create Draft RFQ")
 @Description("Create Draft RFQ with title only")
 public void validSaveAsDraft(){

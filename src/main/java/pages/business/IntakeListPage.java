@@ -9,7 +9,7 @@ public class IntakeListPage {
     public IntakeListPage(GUIDriver driver) {
         this.driver=driver;}
 
-private final By intakeDetailsLocator= By.xpath("//td[@data-index='8']//span[@aria-label='View Details']/button");
+private final By intakeDetailsLocator= By.xpath("//span[@aria-label='View Details']/button");
 public IntakeDetailsPage navigateToIntakeDetailsPage(){
     new NavbarPage(driver).navigateToIntake();
     driver.element().click(intakeDetailsLocator);

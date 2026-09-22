@@ -148,6 +148,7 @@ public class RFQPage {
         LogsManager.info("Close date value selected");
         driver.element().click(okButtonLocator);
         LogsManager.info("Close date confirmed");
+//        driver.element().waitForElementInvisibility(By.xpath("//div[contains(@class,'MuiPickersPopper-root')]"));
         driver.element().click(deliveryDatePickerLocator);
         LogsManager.info("Delivery date picker opened");
         driver.element().click(deliveryDateValueLocator);
@@ -228,4 +229,6 @@ public class RFQPage {
 
         driver.verify().assertEqual(actual, validation, "expected result is" + validation + "but actual is" + actual);
     return this;}
+
+
 }

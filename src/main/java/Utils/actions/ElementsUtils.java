@@ -130,6 +130,16 @@ public class ElementsUtils {
 
         );
     }
+    public static void waitForElementInvisibility(By locator) {
+        fluentWait().until(d -> {
+            try {
+                return d.findElements(locator).isEmpty()
+                        || !d.findElement(locator).isDisplayed();
+            } catch (Exception e) {
+                return true; // stale/gone counts as invisible
+            }
+        });
+    }
   //TODO:Get Dropdowns Options
   public List<String> getDropdownOptions(By optionLocator) {
       List<WebElement> options = driver.findElements(optionLocator);

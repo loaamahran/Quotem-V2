@@ -1,0 +1,263 @@
+[INFO] - [22-09-2026 21:12:25] [main] [Utils.FileUtils] - Log archived as: logs_2026-09-22_09-12-24.log
+[INFO] - [22-09-2026 21:12:25] [main] [Listeners.TestNGListeners] - Test Execution started
+[INFO] - [22-09-2026 21:12:25] [main] [Listeners.TestNGListeners] - Directories cleaned
+[INFO] - [22-09-2026 21:12:25] [main] [Utils.FileUtils] - Directory created successfully:  test-output/screenshots/
+[INFO] - [22-09-2026 21:12:25] [main] [Utils.FileUtils] - Directory created successfully:  test-output/recordings/
+[INFO] - [22-09-2026 21:12:25] [main] [Utils.FileUtils] - Directory created successfully:  src/test/resources/downloads/
+[INFO] - [22-09-2026 21:12:25] [main] [Listeners.TestNGListeners] - Directories created
+[INFO] - [22-09-2026 21:12:25] [main] [Listeners.TestNGListeners] - Properties loaded
+[INFO] - [22-09-2026 21:12:25] [main] [Utils.report.AllureEnvironmentManager] - Allure environment variables set.
+[INFO] - [22-09-2026 21:12:25] [main] [Listeners.TestNGListeners] - Allure environment set
+[INFO] - [22-09-2026 21:12:25] [main] [business.tests.BaseTest] - Properties loaded successfully
+[INFO] - [22-09-2026 21:12:25] [main] [Drivers.GUIDriver] - Initializing GUIDriver with browser: chrome
+[INFO] - [22-09-2026 21:12:25] [main] [Drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [22-09-2026 21:12:30] [main] [Utils.actions.BrowserUtils] - Navigated to URL: https://staging.quotem.tech/login/business
+[INFO] - [22-09-2026 21:12:30] [main] [business.tests.BaseTest] - Test setup complete
+[INFO] - [22-09-2026 21:12:30] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.id: E-mail or phone number  - retrying...
+[INFO] - [22-09-2026 21:12:30] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.id: E-mail or phone number  - retrying...
+[INFO] - [22-09-2026 21:12:30] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.id: E-mail or phone number  - retrying...
+[INFO] - [22-09-2026 21:12:31] [main] [Utils.actions.ElementsUtils] - Typed text:  ahmed.eltabarani@quote-m.com  into element:  By.id: E-mail or phone number
+[INFO] - [22-09-2026 21:12:31] [main] [Utils.actions.ElementsUtils] - Typed text:  Test1234@  into element:  By.id: outlined-adornment-password
+[INFO] - [22-09-2026 21:12:31] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.name: rememberMe
+[INFO] - [22-09-2026 21:12:31] [main] [Utils.actions.BrowserUtils] - Current URL:  https://staging.quotem.tech/login/business/
+[INFO] - [22-09-2026 21:12:31] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //button[@type='submit']
+[INFO] - [22-09-2026 21:12:32] [main] [Utils.actions.BrowserUtils] - URL changed to: https://staging.quotem.tech/route-director
+[INFO] - [22-09-2026 21:12:32] [main] [Listeners.TestNGListeners] - Test Case navigateToCreateRFQ started
+[INFO] - [22-09-2026 21:12:33] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.cssSelector: a[href='/business/purchase-requests']
+[INFO] - [22-09-2026 21:12:33] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //button[contains(text(),'Create')]  - retrying...
+[INFO] - [22-09-2026 21:12:33] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //button[contains(text(),'Create')]
+[INFO] - [22-09-2026 21:12:34] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //span[contains(text(),'Quotations')]
+[INFO] - [22-09-2026 21:12:34] [main] [Utils.actions.BrowserUtils] - Current URL:  https://staging.quotem.tech/business/purchase-requests/create
+[INFO] - [22-09-2026 21:12:34] [main] [Utils.media.ScreenShotUtils] - Screenshot has taken successfully: passed-navigateToCreateRFQ
+[INFO] - [22-09-2026 21:12:34] [main] [Listeners.TestNGListeners] - Test Case navigateToCreateRFQ passed
+[INFO] - [22-09-2026 21:12:34] [main] [Drivers.GUIDriver] - Initializing GUIDriver with browser: chrome
+[INFO] - [22-09-2026 21:12:34] [main] [Drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [22-09-2026 21:12:37] [main] [Utils.actions.BrowserUtils] - Navigated to URL: https://staging.quotem.tech/login/business
+[INFO] - [22-09-2026 21:12:37] [main] [business.tests.BaseTest] - Test setup complete
+[INFO] - [22-09-2026 21:12:37] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.id: E-mail or phone number  - retrying...
+[INFO] - [22-09-2026 21:12:37] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.id: E-mail or phone number  - retrying...
+[INFO] - [22-09-2026 21:12:37] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.id: E-mail or phone number  - retrying...
+[INFO] - [22-09-2026 21:12:37] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.id: E-mail or phone number  - retrying...
+[INFO] - [22-09-2026 21:12:38] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.id: E-mail or phone number  - retrying...
+[INFO] - [22-09-2026 21:12:38] [main] [Utils.actions.ElementsUtils] - Typed text:  ahmed.eltabarani@quote-m.com  into element:  By.id: E-mail or phone number
+[INFO] - [22-09-2026 21:12:38] [main] [Utils.actions.ElementsUtils] - Typed text:  Test1234@  into element:  By.id: outlined-adornment-password
+[INFO] - [22-09-2026 21:12:38] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.name: rememberMe
+[INFO] - [22-09-2026 21:12:38] [main] [Utils.actions.BrowserUtils] - Current URL:  https://staging.quotem.tech/login/business/
+[INFO] - [22-09-2026 21:12:38] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //button[@type='submit']
+[INFO] - [22-09-2026 21:12:39] [main] [Utils.actions.BrowserUtils] - URL changed to: https://staging.quotem.tech/route-director
+[INFO] - [22-09-2026 21:12:40] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.cssSelector: a[href='/business/purchase-requests']
+[INFO] - [22-09-2026 21:12:40] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //button[contains(text(),'Create')]  - retrying...
+[INFO] - [22-09-2026 21:12:40] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //button[contains(text(),'Create')]
+[INFO] - [22-09-2026 21:12:40] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //span[contains(text(),'Quotations')]
+[INFO] - [22-09-2026 21:12:40] [main] [Listeners.TestNGListeners] - Test Case validPublicBidRFQ started
+[INFO] - [22-09-2026 21:12:40] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.id: react-select-2-input  - retrying...
+[INFO] - [22-09-2026 21:12:41] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.id: react-select-2-input
+[INFO] - [22-09-2026 21:12:41] [main] [pages.business.RFQPage] - Project dropdown opened
+[INFO] - [22-09-2026 21:12:41] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //div[@id='react-select-2-listbox']//*[@role='option' and contains(text(),'ProcureLink')]  - retrying...
+[INFO] - [22-09-2026 21:12:41] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //div[@id='react-select-2-listbox']//*[@role='option' and contains(text(),'ProcureLink')]  - retrying...
+[INFO] - [22-09-2026 21:12:41] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //div[@id='react-select-2-listbox']//*[@role='option' and contains(text(),'ProcureLink')]  - retrying...
+[INFO] - [22-09-2026 21:12:42] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //div[@id='react-select-2-listbox']//*[@role='option' and contains(text(),'ProcureLink')]
+[INFO] - [22-09-2026 21:12:42] [main] [pages.business.RFQPage] - Project By.xpath: //div[@id='react-select-2-listbox']//*[@role='option' and contains(text(),'ProcureLink')] has been selected
+[INFO] - [22-09-2026 21:12:42] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.id: react-select-3-input
+[INFO] - [22-09-2026 21:12:42] [main] [pages.business.RFQPage] - Procurement Activity dropdown opened
+[INFO] - [22-09-2026 21:12:42] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //div[@id='react-select-3-listbox']//*[@role='option' and contains(text(),'Office')]
+[INFO] - [22-09-2026 21:12:42] [main] [pages.business.RFQPage] - Procurement Activity By.xpath: //div[@id='react-select-3-listbox']//*[@role='option' and contains(text(),'Office')] has been selected
+[INFO] - [22-09-2026 21:12:42] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.id: react-select-4-input
+[INFO] - [22-09-2026 21:12:42] [main] [pages.business.RFQPage] - Department dropdown opened
+[INFO] - [22-09-2026 21:12:42] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //div[@id='react-select-4-listbox']//*[@role='option' and contains(text(),'Backend')]
+[INFO] - [22-09-2026 21:12:42] [main] [pages.business.RFQPage] - Department By.xpath: //div[@id='react-select-4-listbox']//*[@role='option' and contains(text(),'Backend')] has been selected
+[INFO] - [22-09-2026 21:12:42] [main] [Utils.actions.ElementsUtils] - Typed text:  1234567891790100745864  into element:  By.id: Reference Purchase Number
+[INFO] - [22-09-2026 21:12:42] [main] [pages.business.RFQPage] - RFQ reference number entered: 1234567891790100745864
+[INFO] - [22-09-2026 21:12:43] [main] [Utils.actions.ElementsUtils] - Typed text:  RFQ2026-09-22_09-12-25  into element:  By.id: Requests for Quotations Title
+[INFO] - [22-09-2026 21:12:43] [main] [pages.business.RFQPage] - RFQ title entered: RFQ2026-09-22_09-12-25
+[INFO] - [22-09-2026 21:12:43] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.id: react-select-5-input
+[INFO] - [22-09-2026 21:12:43] [main] [pages.business.RFQPage] - Shipping Addresses dropdown opened
+[INFO] - [22-09-2026 21:12:43] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.id: react-select-5-option-3
+[INFO] - [22-09-2026 21:12:43] [main] [pages.business.RFQPage] - Shipping Address By.id: react-select-5-option-3 has been selected
+[INFO] - [22-09-2026 21:12:43] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.id: react-select-6-input
+[INFO] - [22-09-2026 21:12:43] [main] [pages.business.RFQPage] - Payment method dropdown opened
+[INFO] - [22-09-2026 21:12:43] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //div[@id='react-select-6-listbox']//*[@role='option' and contains(text(),'Bank')]
+[INFO] - [22-09-2026 21:12:43] [main] [pages.business.RFQPage] - Payment method By.xpath: //div[@id='react-select-6-listbox']//*[@role='option' and contains(text(),'Bank')] has been selected
+[INFO] - [22-09-2026 21:12:44] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //input[@name='closeAt']/ancestor::div[contains(@class,'MuiInputBase-root')]//button[@aria-label='Choose date']
+[INFO] - [22-09-2026 21:12:44] [main] [pages.business.RFQPage] - Close date picker opened
+[INFO] - [22-09-2026 21:12:45] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //button[text()='28']
+[INFO] - [22-09-2026 21:12:45] [main] [pages.business.RFQPage] - Close date value selected
+[INFO] - [22-09-2026 21:12:45] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //button[text()='OK']
+[INFO] - [22-09-2026 21:12:45] [main] [pages.business.RFQPage] - Close date confirmed
+[INFO] - [22-09-2026 21:12:45] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //input[@name='expectedDeliveryAt']/ancestor::div[contains(@class,'MuiInputBase-root')]//button[@aria-label='Choose date']
+[INFO] - [22-09-2026 21:12:45] [main] [pages.business.RFQPage] - Delivery date picker opened
+[INFO] - [22-09-2026 21:12:45] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //button[text()='30']  - retrying...
+[INFO] - [22-09-2026 21:12:45] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //button[text()='30']
+[INFO] - [22-09-2026 21:12:45] [main] [pages.business.RFQPage] - Delivery date value selected
+[INFO] - [22-09-2026 21:12:45] [main] [pages.business.RFQPage] - Delivery date confirmed
+[INFO] - [22-09-2026 21:12:46] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.name: dateIndicator
+[INFO] - [22-09-2026 21:12:46] [main] [pages.business.RFQPage] - Need clarification checkbox selected
+[INFO] - [22-09-2026 21:12:46] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //input[@name='questionsCloseAt']/ancestor::div[contains(@class,'MuiInputBase-root')]//button[@aria-label='Choose date']
+[INFO] - [22-09-2026 21:12:46] [main] [pages.business.RFQPage] - Clarification date picker opened
+[INFO] - [22-09-2026 21:12:47] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //button[text()='25']  - retrying...
+[INFO] - [22-09-2026 21:12:48] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //button[text()='25']
+[INFO] - [22-09-2026 21:12:48] [main] [pages.business.RFQPage] - Clarification date value selected
+[INFO] - [22-09-2026 21:12:48] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //button[text()='OK']
+[INFO] - [22-09-2026 21:12:48] [main] [pages.business.RFQPage] - Clarification date confirmed
+[INFO] - [22-09-2026 21:12:48] [main] [Utils.actions.ElementsUtils] - Typed text:  Selenium Justification  into element:  By.cssSelector: textarea[name=justifications]
+[INFO] - [22-09-2026 21:12:48] [main] [pages.business.RFQPage] - Justification entered: Selenium Justification
+[INFO] - [22-09-2026 21:12:48] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.name: isSubcontractor
+[INFO] - [22-09-2026 21:12:49] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //button[contains(.,'Add Catalog item')]
+[INFO] - [22-09-2026 21:12:49] [main] [pages.business.RFQPage] - Add Catalog Item button is clicked
+[INFO] - [22-09-2026 21:12:49] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.id: react-select-9-input
+[INFO] - [22-09-2026 21:12:49] [main] [Utils.actions.ElementsUtils] - Typed text:  Selenium  into element:  By.id: react-select-9-input
+[INFO] - [22-09-2026 21:12:49] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //div[@id='react-select-9-listbox']//p[contains(text(),'Selenium')]  - retrying...
+[INFO] - [22-09-2026 21:12:49] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //div[@id='react-select-9-listbox']//p[contains(text(),'Selenium')]  - retrying...
+[INFO] - [22-09-2026 21:12:49] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //div[@id='react-select-9-listbox']//p[contains(text(),'Selenium')]  - retrying...
+[INFO] - [22-09-2026 21:12:49] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //div[@id='react-select-9-listbox']//p[contains(text(),'Selenium')]  - retrying...
+[INFO] - [22-09-2026 21:12:50] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //div[@id='react-select-9-listbox']//p[contains(text(),'Selenium')]  - retrying...
+[INFO] - [22-09-2026 21:12:50] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //div[@id='react-select-9-listbox']//p[contains(text(),'Selenium')]  - retrying...
+[INFO] - [22-09-2026 21:12:50] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //div[@id='react-select-9-listbox']//p[contains(text(),'Selenium')]  - retrying...
+[INFO] - [22-09-2026 21:12:50] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //div[@id='react-select-9-listbox']//p[contains(text(),'Selenium')]
+[INFO] - [22-09-2026 21:12:50] [main] [pages.business.RFQPage] - Catalog item Selenium selected from dropdown
+[INFO] - [22-09-2026 21:12:50] [main] [Utils.actions.ElementsUtils] - Typed text:  3  into element:  By.xpath: //input[@name='items[0].quantity']
+[INFO] - [22-09-2026 21:12:50] [main] [pages.business.RFQPage] - Quantity entered: 3
+[INFO] - [22-09-2026 21:12:50] [main] [Utils.actions.ElementsUtils] - Typed text:    into element:  By.xpath: //textarea[@name='items[0].description']
+[INFO] - [22-09-2026 21:12:50] [main] [pages.business.RFQPage] - Catalog item description entered: 
+[INFO] - [22-09-2026 21:12:51] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.cssSelector: input[value='0'][name='bid']
+[INFO] - [22-09-2026 21:12:52] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //button[text()='Add']
+[INFO] - [22-09-2026 21:12:52] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //p[text()='Art']//preceding-sibling::span//input[@type='checkbox']
+[INFO] - [22-09-2026 21:12:52] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //button[contains(text(),'Save')]
+[INFO] - [22-09-2026 21:12:52] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //button[contains(text(),'Create')]
+[INFO] - [22-09-2026 21:12:52] [main] [pages.business.RFQPage] - Submit button is clicked and redirected to RFQ details page
+[INFO] - [22-09-2026 21:12:52] [main] [Utils.actions.ElementsUtils] - Unable to get text from element:  By.xpath: //span[contains(text(),'RFQ2026-09-22_09-12-25')]  - retrying...
+[INFO] - [22-09-2026 21:12:52] [main] [Utils.actions.ElementsUtils] - Unable to get text from element:  By.xpath: //span[contains(text(),'RFQ2026-09-22_09-12-25')]  - retrying...
+[INFO] - [22-09-2026 21:12:52] [main] [Utils.actions.ElementsUtils] - Unable to get text from element:  By.xpath: //span[contains(text(),'RFQ2026-09-22_09-12-25')]  - retrying...
+[INFO] - [22-09-2026 21:12:52] [main] [Utils.actions.ElementsUtils] - Unable to get text from element:  By.xpath: //span[contains(text(),'RFQ2026-09-22_09-12-25')]  - retrying...
+[INFO] - [22-09-2026 21:12:53] [main] [Utils.actions.ElementsUtils] - Unable to get text from element:  By.xpath: //span[contains(text(),'RFQ2026-09-22_09-12-25')]  - retrying...
+[INFO] - [22-09-2026 21:12:53] [main] [Utils.actions.ElementsUtils] - Unable to get text from element:  By.xpath: //span[contains(text(),'RFQ2026-09-22_09-12-25')]  - retrying...
+[INFO] - [22-09-2026 21:12:53] [main] [Utils.actions.ElementsUtils] - Unable to get text from element:  By.xpath: //span[contains(text(),'RFQ2026-09-22_09-12-25')]  - retrying...
+[INFO] - [22-09-2026 21:12:53] [main] [Utils.actions.ElementsUtils] - Unable to get text from element:  By.xpath: //span[contains(text(),'RFQ2026-09-22_09-12-25')]  - retrying...
+[INFO] - [22-09-2026 21:12:53] [main] [Utils.actions.ElementsUtils] - Unable to get text from element:  By.xpath: //span[contains(text(),'RFQ2026-09-22_09-12-25')]  - retrying...
+[INFO] - [22-09-2026 21:12:53] [main] [Utils.actions.ElementsUtils] - Unable to get text from element:  By.xpath: //span[contains(text(),'RFQ2026-09-22_09-12-25')]  - retrying...
+[INFO] - [22-09-2026 21:12:53] [main] [Utils.actions.ElementsUtils] - Unable to get text from element:  By.xpath: //span[contains(text(),'RFQ2026-09-22_09-12-25')]  - retrying...
+[INFO] - [22-09-2026 21:12:54] [main] [Utils.actions.ElementsUtils] - Unable to get text from element:  By.xpath: //span[contains(text(),'RFQ2026-09-22_09-12-25')]  - retrying...
+[INFO] - [22-09-2026 21:12:54] [main] [Utils.actions.ElementsUtils] - Unable to get text from element:  By.xpath: //span[contains(text(),'RFQ2026-09-22_09-12-25')]  - retrying...
+[INFO] - [22-09-2026 21:12:54] [main] [Utils.actions.ElementsUtils] - Unable to get text from element:  By.xpath: //span[contains(text(),'RFQ2026-09-22_09-12-25')]  - retrying...
+[INFO] - [22-09-2026 21:12:54] [main] [Utils.actions.ElementsUtils] - Unable to get text from element:  By.xpath: //span[contains(text(),'RFQ2026-09-22_09-12-25')]  - retrying...
+[INFO] - [22-09-2026 21:12:54] [main] [Utils.actions.ElementsUtils] - Got text:  RFQ2026-09-22_09-12-25  from element:  By.xpath: //span[contains(text(),'RFQ2026-09-22_09-12-25')]
+[INFO] - [22-09-2026 21:12:55] [main] [Utils.media.ScreenShotUtils] - Screenshot has taken successfully: passed-validPublicBidRFQ
+[INFO] - [22-09-2026 21:12:55] [main] [Listeners.TestNGListeners] - Test Case validPublicBidRFQ passed
+[INFO] - [22-09-2026 21:12:55] [main] [Drivers.GUIDriver] - Initializing GUIDriver with browser: chrome
+[INFO] - [22-09-2026 21:12:55] [main] [Drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [22-09-2026 21:12:59] [main] [Utils.actions.BrowserUtils] - Navigated to URL: https://staging.quotem.tech/login/business
+[INFO] - [22-09-2026 21:12:59] [main] [business.tests.BaseTest] - Test setup complete
+[INFO] - [22-09-2026 21:12:59] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.id: E-mail or phone number  - retrying...
+[INFO] - [22-09-2026 21:12:59] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.id: E-mail or phone number  - retrying...
+[INFO] - [22-09-2026 21:13:00] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.id: E-mail or phone number  - retrying...
+[INFO] - [22-09-2026 21:13:00] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.id: E-mail or phone number  - retrying...
+[INFO] - [22-09-2026 21:13:00] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.id: E-mail or phone number  - retrying...
+[INFO] - [22-09-2026 21:13:00] [main] [Utils.actions.ElementsUtils] - Typed text:  ahmed.eltabarani@quote-m.com  into element:  By.id: E-mail or phone number
+[INFO] - [22-09-2026 21:13:01] [main] [Utils.actions.ElementsUtils] - Typed text:  Test1234@  into element:  By.id: outlined-adornment-password
+[INFO] - [22-09-2026 21:13:01] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.name: rememberMe
+[INFO] - [22-09-2026 21:13:01] [main] [Utils.actions.BrowserUtils] - Current URL:  https://staging.quotem.tech/login/business/
+[INFO] - [22-09-2026 21:13:01] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //button[@type='submit']
+[INFO] - [22-09-2026 21:13:02] [main] [Utils.actions.BrowserUtils] - URL changed to: https://staging.quotem.tech/route-director
+[INFO] - [22-09-2026 21:13:02] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.cssSelector: a[href='/business/intakes']  - retrying...
+[INFO] - [22-09-2026 21:13:02] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.cssSelector: a[href='/business/intakes']
+[INFO] - [22-09-2026 21:13:02] [main] [Listeners.TestNGListeners] - Test Case validIntake started
+[INFO] - [22-09-2026 21:13:02] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //button[contains(text(),'Create')]  - retrying...
+[INFO] - [22-09-2026 21:13:02] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //button[contains(text(),'Create')]  - retrying...
+[INFO] - [22-09-2026 21:13:03] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //button[contains(text(),'Create')]  - retrying...
+[INFO] - [22-09-2026 21:13:03] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //button[contains(text(),'Create')]
+[INFO] - [22-09-2026 21:13:03] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.name: title  - retrying...
+[INFO] - [22-09-2026 21:13:04] [main] [Utils.actions.ElementsUtils] - Typed text:  Intake2026-09-22_09-12-25  into element:  By.name: title
+[INFO] - [22-09-2026 21:13:04] [main] [pages.business.IntakePage] - Intake Title Added Intake2026-09-22_09-12-25
+[INFO] - [22-09-2026 21:13:04] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.id: react-select-2-input
+[INFO] - [22-09-2026 21:13:04] [main] [pages.business.IntakePage] - Intake Project Dropdown Clicked 
+[INFO] - [22-09-2026 21:13:04] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //div[contains(text(),'Supply Sphere')]
+[INFO] - [22-09-2026 21:13:04] [main] [pages.business.IntakePage] - Project Option SelectedSupply Sphere
+[INFO] - [22-09-2026 21:13:05] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.cssSelector: button[aria-label='Choose date']
+[INFO] - [22-09-2026 21:13:05] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //button[text()='30']
+[INFO] - [22-09-2026 21:13:05] [main] [Utils.actions.ElementsUtils] - Typed text:  I need for project scope Q4 3 laptops 7 chairs and 2 screens  into element:  By.name: specifications
+[INFO] - [22-09-2026 21:13:05] [main] [pages.business.IntakePage] - Intake Specifications addedI need for project scope Q4 3 laptops 7 chairs and 2 screens
+[INFO] - [22-09-2026 21:13:06] [main] [Utils.actions.ElementsUtils] - Typed text:  You can source from bright future supplies  into element:  By.name: suggestions
+[INFO] - [22-09-2026 21:13:06] [main] [pages.business.IntakePage] - Intake suggesstion  addedYou can source from bright future supplies
+[INFO] - [22-09-2026 21:13:06] [main] [Utils.actions.ElementsUtils] - File uploaded:  src/test/resources/attachments/IntakeAttachment.png  using element:  By.cssSelector: input[type='file']
+[INFO] - [22-09-2026 21:13:06] [main] [pages.business.IntakePage] - Intake file attachment uploadedsrc/test/resources/attachments/IntakeAttachment.png
+[INFO] - [22-09-2026 21:13:07] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //button[contains(text(),'Create')]  - retrying...
+[INFO] - [22-09-2026 21:13:08] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //button[contains(text(),'Create')]  - retrying...
+[INFO] - [22-09-2026 21:13:09] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //button[contains(text(),'Create')]  - retrying...
+[INFO] - [22-09-2026 21:13:09] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //button[contains(text(),'Create')]
+[INFO] - [22-09-2026 21:13:09] [main] [pages.business.IntakePage] - Intake created successfully
+[INFO] - [22-09-2026 21:13:10] [main] [Listeners.TestNGListeners] - Test Case validIntake passed
+[INFO] - [22-09-2026 21:13:10] [main] [Drivers.GUIDriver] - Initializing GUIDriver with browser: chrome
+[INFO] - [22-09-2026 21:13:10] [main] [Drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [22-09-2026 21:13:15] [main] [Utils.actions.BrowserUtils] - Navigated to URL: https://staging.quotem.tech/login/business
+[INFO] - [22-09-2026 21:13:15] [main] [business.tests.BaseTest] - Test setup complete
+[INFO] - [22-09-2026 21:13:15] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.id: E-mail or phone number  - retrying...
+[INFO] - [22-09-2026 21:13:15] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.id: E-mail or phone number  - retrying...
+[INFO] - [22-09-2026 21:13:15] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.id: E-mail or phone number  - retrying...
+[INFO] - [22-09-2026 21:13:15] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.id: E-mail or phone number  - retrying...
+[INFO] - [22-09-2026 21:13:15] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.id: E-mail or phone number  - retrying...
+[INFO] - [22-09-2026 21:13:16] [main] [Utils.actions.ElementsUtils] - Typed text:  ahmed.eltabarani@quote-m.com  into element:  By.id: E-mail or phone number
+[INFO] - [22-09-2026 21:13:16] [main] [Utils.actions.ElementsUtils] - Typed text:  Test1234@  into element:  By.id: outlined-adornment-password
+[INFO] - [22-09-2026 21:13:16] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.name: rememberMe
+[INFO] - [22-09-2026 21:13:16] [main] [Utils.actions.BrowserUtils] - Current URL:  https://staging.quotem.tech/login/business/
+[INFO] - [22-09-2026 21:13:16] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //button[@type='submit']
+[INFO] - [22-09-2026 21:13:17] [main] [Utils.actions.BrowserUtils] - URL changed to: https://staging.quotem.tech/route-director
+[INFO] - [22-09-2026 21:13:17] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.cssSelector: a[href='/business/intakes']  - retrying...
+[INFO] - [22-09-2026 21:13:18] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.cssSelector: a[href='/business/intakes']  - retrying...
+[INFO] - [22-09-2026 21:13:18] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.cssSelector: a[href='/business/intakes']  - retrying...
+[INFO] - [22-09-2026 21:13:18] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.cssSelector: a[href='/business/intakes']  - retrying...
+[INFO] - [22-09-2026 21:13:18] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.cssSelector: a[href='/business/intakes']
+[INFO] - [22-09-2026 21:13:18] [main] [Listeners.TestNGListeners] - Test Case navigateToIntakeDetailsTest started
+[INFO] - [22-09-2026 21:13:18] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.cssSelector: a[href='/business/intakes']
+[INFO] - [22-09-2026 21:13:18] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //span[@aria-label='View Details']/button  - retrying...
+[INFO] - [22-09-2026 21:13:18] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //span[@aria-label='View Details']/button  - retrying...
+[INFO] - [22-09-2026 21:13:19] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //span[@aria-label='View Details']/button  - retrying...
+[INFO] - [22-09-2026 21:13:19] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //span[@aria-label='View Details']/button  - retrying...
+[INFO] - [22-09-2026 21:13:19] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //span[@aria-label='View Details']/button  - retrying...
+[INFO] - [22-09-2026 21:13:19] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //span[@aria-label='View Details']/button  - retrying...
+[INFO] - [22-09-2026 21:13:19] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //span[@aria-label='View Details']/button
+[INFO] - [22-09-2026 21:13:19] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.name: comment  - retrying...
+[INFO] - [22-09-2026 21:13:20] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.name: comment  - retrying...
+[INFO] - [22-09-2026 21:13:20] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.name: comment  - retrying...
+[INFO] - [22-09-2026 21:13:20] [main] [Utils.actions.ElementsUtils] - Typed text:  Please Source as soon as possible  into element:  By.name: comment
+[INFO] - [22-09-2026 21:13:20] [main] [pages.business.IntakeDetailsPage] - Intake Comment is addedPlease Source as soon as possible
+[INFO] - [22-09-2026 21:13:20] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.cssSelector: button[aria-label='Add Clarification']
+[INFO] - [22-09-2026 21:13:20] [main] [pages.business.IntakeDetailsPage] - Intake Comment is sent successfully
+[INFO] - [22-09-2026 21:13:20] [main] [Listeners.TestNGListeners] - Test Case navigateToIntakeDetailsTest passed
+[INFO] - [22-09-2026 21:13:20] [main] [Drivers.GUIDriver] - Initializing GUIDriver with browser: chrome
+[INFO] - [22-09-2026 21:13:20] [main] [Drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [22-09-2026 21:13:25] [main] [Utils.actions.BrowserUtils] - Navigated to URL: https://staging.quotem.tech/login/business
+[INFO] - [22-09-2026 21:13:25] [main] [business.tests.BaseTest] - Test setup complete
+[INFO] - [22-09-2026 21:13:25] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.id: E-mail or phone number  - retrying...
+[INFO] - [22-09-2026 21:13:25] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.id: E-mail or phone number  - retrying...
+[INFO] - [22-09-2026 21:13:25] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.id: E-mail or phone number  - retrying...
+[INFO] - [22-09-2026 21:13:25] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.id: E-mail or phone number  - retrying...
+[INFO] - [22-09-2026 21:13:26] [main] [Utils.actions.ElementsUtils] - Element not interactable yet:  By.id: E-mail or phone number  - retrying...
+[INFO] - [22-09-2026 21:13:26] [main] [Utils.actions.ElementsUtils] - Typed text:  ahmed.eltabarani@quote-m.com  into element:  By.id: E-mail or phone number
+[INFO] - [22-09-2026 21:13:26] [main] [Utils.actions.ElementsUtils] - Typed text:  Test1234@  into element:  By.id: outlined-adornment-password
+[INFO] - [22-09-2026 21:13:26] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.name: rememberMe
+[INFO] - [22-09-2026 21:13:26] [main] [Utils.actions.BrowserUtils] - Current URL:  https://staging.quotem.tech/login/business/
+[INFO] - [22-09-2026 21:13:27] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //button[@type='submit']
+[INFO] - [22-09-2026 21:13:27] [main] [Utils.actions.BrowserUtils] - URL changed to: https://staging.quotem.tech/business/dashboard/overview?period=this_quarter
+[INFO] - [22-09-2026 21:13:28] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.cssSelector: a[href='/business/procurement-activities']
+[INFO] - [22-09-2026 21:13:28] [main] [Listeners.TestNGListeners] - Test Case createNewValidActivity started
+[INFO] - [22-09-2026 21:13:28] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //button[contains(text(),'New Activity')]  - retrying...
+[INFO] - [22-09-2026 21:13:28] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //button[contains(text(),'New Activity')]  - retrying...
+[INFO] - [22-09-2026 21:13:28] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //button[contains(text(),'New Activity')]  - retrying...
+[INFO] - [22-09-2026 21:13:28] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //button[contains(text(),'New Activity')]  - retrying...
+[INFO] - [22-09-2026 21:13:28] [main] [Utils.actions.ElementsUtils] - Element not clickable yet:  By.xpath: //button[contains(text(),'New Activity')]  - retrying...
+[INFO] - [22-09-2026 21:13:29] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //button[contains(text(),'New Activity')]
+[INFO] - [22-09-2026 21:13:29] [main] [pages.business.ProcurementActivityPage] - New Activity Button is clicked
+[INFO] - [22-09-2026 21:13:29] [main] [Utils.actions.ElementsUtils] - Typed text:  ProcureCheck  into element:  By.id: activity-name
+[INFO] - [22-09-2026 21:13:29] [main] [pages.business.ProcurementActivityPage] - Activity Name is addedProcureCheck
+[INFO] - [22-09-2026 21:13:29] [main] [Utils.actions.ElementsUtils] - Typed text:  1000,000,00  into element:  By.id: planned-cost
+[INFO] - [22-09-2026 21:13:29] [main] [pages.business.ProcurementActivityPage] - Activity Cost is added1000,000,00
+[INFO] - [22-09-2026 21:13:29] [main] [Utils.actions.ElementsUtils] - Clicked on element:  By.xpath: //button[contains(text(),'Create Activity')]
+[INFO] - [22-09-2026 21:13:29] [main] [pages.business.ProcurementActivityPage] - New Procurement Activity Created Successfully with name:ProcureCheck and cost:1000,000,00
+[INFO] - [22-09-2026 21:13:29] [main] [Utils.actions.ElementsUtils] - Got text:    from element:  By.id: activity-name
+[INFO] - [22-09-2026 21:13:29] [main] [Listeners.TestNGListeners] - Test Case createNewValidActivity failed
+[INFO] - [22-09-2026 21:13:29] [main] [Utils.report.AllureReportGenerator] - Killed previous Allure server (PID 6540)
+[INFO] - [22-09-2026 21:13:30] [main] [Utils.report.AllureReportGenerator] - Old report deleted
+[INFO] - [22-09-2026 21:13:30] [main] [Utils.TerminalUtils] - Executing: C:\Users\DELL\AppData\Roaming\npm\allure.cmd generate --output test-output/full-report test-output/allure-results
+[INFO] - [22-09-2026 21:13:33] [main] [Utils.TerminalUtils] - Command succeeded
+[INFO] - [22-09-2026 21:13:33] [main] [Utils.TerminalUtils] - Executing (no wait): C:\Users\DELL\AppData\Roaming\npm\allure.cmd open C:\Users\DELL\Desktop\Quotem-V2\test-output\full-report
+[INFO] - [22-09-2026 21:13:33] [main] [Listeners.TestNGListeners] - Test Execution Finished
